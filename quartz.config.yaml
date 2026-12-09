@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: TrackWorkout.github.io
+  baseUrl: KeshigomuK.github.io/Track-Workouts
   ignorePatterns:
     - private
     - templates
