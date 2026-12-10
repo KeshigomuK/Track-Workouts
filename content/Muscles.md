@@ -1,5 +1,0 @@
-[[Glute]]
-[[Hamstring]]
-[[Hip Flexor]]
-[[Quadricep]]
-[[Core]]

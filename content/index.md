@@ -1,6 +1,8 @@
 ---
-title: Welcome to Quartz
+title: Workout, Muscles, Tendons Related to Track
 ---
+# [[Workouts]]
+[[Workouts]] are listed [[Workouts|here]]
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+# Learning
+Learn more about how each [[muscles]] and [[tendons]] works when running

@@ -1,0 +1,8 @@
+[[Glutes]]
+[[Hamstrings]]
+[[Hip Flexor]]
+[[Quads|Quadricep]]
+[[Core]]
+[[Groin]]
+[[Calves]]
+[[Abdominals]]
