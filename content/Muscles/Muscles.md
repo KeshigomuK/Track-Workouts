@@ -4,5 +4,5 @@
 [[Quads|Quadricep]]
 [[Core]]
 [[Groin]]
-[[Calves]]
+[[Calf]]
 [[Abdominals]]

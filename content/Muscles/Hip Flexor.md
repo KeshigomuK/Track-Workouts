@@ -9,13 +9,13 @@ As long it is not severe it is treatable at home. [^1]
 - Staying off using the muscle as much as possible for the first few days
 - Ice pack can help relieve pain and swelling. Apply for 20 minutes and repeat it for few days.
 - Raise the leg above the heart as often as possible to help relieve pain and inflammation.
-# Prevention
+# Injury Prevention
 Stuff to prevent injuries for hip flexor [^1]
 - Warm up before engaging in activities
 - Do proper cool down after exercising
 - Strengthen [[Core|core muscles]] and [[Glutes|glutes]]. It balances and stabilize the body.
 - Before going back to regular exercise, be sure that injury has fully healed.
-# Exercises
+# [[Workouts]]
 - [[Pigeon Pose]]
 - [[Seated Butterfly Stretch]]
 - [[Straight Leg Raises]]
