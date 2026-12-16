@@ -117,7 +117,7 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/search':
-        specifier: ^1.1.5
+        specifier: ^1.1.6
         version: 1.1.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/short-permalinks':
         specifier: ^1.2.0
